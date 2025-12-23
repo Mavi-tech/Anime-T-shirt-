@@ -1,0 +1,55 @@
+<svg viewBox="0 0 600 750" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="dbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffaa00;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#ff6600;stop-opacity:0.4" />
+    </linearGradient>
+    <filter id="dbShadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  <rect width="600" height="750" fill="#1a1410"/>
+  <circle cx="300" cy="350" r="280" fill="url(#dbBg)" filter="url(#dbShadow)"/>
+  
+  <!-- Hair (black spiky) -->
+  <path d="M 200 200 Q 150 150 180 100 Q 200 80 250 70 Q 300 50 350 70 Q 400 80 420 100 Q 450 150 400 200" fill="#000" filter="url(#dbShadow)"/>
+  <polygon points="250,70 260,40 270,75" fill="#000"/>
+  <polygon points="300,50 310,20 320,60" fill="#000"/>
+  <polygon points="350,70 360,40 370,75" fill="#000"/>
+  
+  <!-- Face -->
+  <ellipse cx="300" cy="250" rx="85" ry="95" fill="#f5deb3" filter="url(#dbShadow)"/>
+  
+  <!-- Eyes -->
+  <ellipse cx="270" cy="220" rx="20" ry="28" fill="#fff" filter="url(#dbShadow)"/>
+  <ellipse cx="330" cy="220" rx="20" ry="28" fill="#fff" filter="url(#dbShadow)"/>
+  <circle cx="270" cy="225" r="14" fill="#000"/>
+  <circle cx="330" cy="225" r="14" fill="#000"/>
+  <circle cx="268" cy="218" r="6" fill="#fff" opacity="0.8"/>
+  <circle cx="328" cy="218" r="6" fill="#fff" opacity="0.8"/>
+  
+  <!-- Nose -->
+  <line x1="300" y1="240" x2="300" y2="270" stroke="#d4a574" stroke-width="2"/>
+  
+  <!-- Mouth -->
+  <path d="M 280 300 Q 300 320 320 300" stroke="#c9a87c" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Gi Outfit - Blue -->
+  <polygon points="160,330 440,330 420,600 180,600" fill="#0055aa" filter="url(#dbShadow)"/>
+  
+  <!-- Gi inner - Orange/red -->
+  <polygon points="180,360 420,360 410,500 190,500" fill="#ff6600" filter="url(#dbShadow)"/>
+  
+  <!-- Arms -->
+  <ellipse cx="120" cy="420" rx="35" ry="110" fill="#f5deb3" filter="url(#dbShadow)"/>
+  <ellipse cx="480" cy="420" rx="35" ry="110" fill="#f5deb3" filter="url(#dbShadow)"/>
+  
+  <!-- Hands -->
+  <circle cx="100" cy="530" r="25" fill="#f5deb3" filter="url(#dbShadow)"/>
+  <circle cx="500" cy="530" r="25" fill="#f5deb3" filter="url(#dbShadow)"/>
+  
+  <!-- Energy aura effect -->
+  <circle cx="300" cy="400" r="160" fill="none" stroke="#ffaa00" stroke-width="2" opacity="0.5" filter="url(#dbShadow)"/>
+  <circle cx="300" cy="400" r="180" fill="none" stroke="#ffaa00" stroke-width="1" opacity="0.3" filter="url(#dbShadow)"/>
+</svg>

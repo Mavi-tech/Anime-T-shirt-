@@ -1,0 +1,59 @@
+<svg viewBox="0 0 600 750" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="aotBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b4513;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:0.2" />
+    </linearGradient>
+    <filter id="aotShadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  <rect width="600" height="750" fill="#0a0a14"/>
+  <circle cx="300" cy="350" r="280" fill="url(#aotBg)" filter="url(#aotShadow)"/>
+  
+  <!-- Dark brown hair -->
+  <path d="M 220 190 L 200 140 L 240 180 L 260 100 L 290 170 L 310 80 L 330 170 L 360 100 L 400 180 L 420 140 L 400 200 Q 350 170 300 170 Q 250 170 220 190" fill="#333" filter="url(#aotShadow)"/>
+  
+  <!-- Face -->
+  <ellipse cx="300" cy="270" rx="90" ry="105" fill="#f5deb3" filter="url(#aotShadow)"/>
+  
+  <!-- Eyes (determined look) -->
+  <ellipse cx="265" cy="235" rx="20" ry="28" fill="#fff" filter="url(#aotShadow)"/>
+  <ellipse cx="335" cy="235" rx="20" ry="28" fill="#fff" filter="url(#aotShadow)"/>
+  <circle cx="265" cy="240" r="14" fill="#0088ff"/>
+  <circle cx="335" cy="240" r="14" fill="#0088ff"/>
+  <circle cx="262" cy="232" r="6" fill="#fff" opacity="0.9"/>
+  <circle cx="332" cy="232" r="6" fill="#fff" opacity="0.9"/>
+  
+  <!-- Eyebrows (determined) -->
+  <path d="M 245 225 Q 265 220 285 224" stroke="#333" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M 315 224 Q 335 220 355 225" stroke="#333" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Nose -->
+  <line x1="300" y1="255" x2="300" y2="280" stroke="#d4a574" stroke-width="2"/>
+  
+  <!-- Determined mouth -->
+  <path d="M 280 310 L 320 310" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Brown military uniform -->
+  <polygon points="160,360 440,360 420,670 180,670" fill="#8b4513" filter="url(#aotShadow)"/>
+  
+  <!-- Wings of Freedom emblem on chest -->
+  <g transform="translate(300, 410)">
+    <circle cx="0" cy="0" r="35" fill="#fff" filter="url(#aotShadow)"/>
+    <circle cx="0" cy="0" r="30" fill="#8b4513"/>
+    <!-- Left wing -->
+    <polygon points="0,0 -35,-50 -20,0 -45,-5" fill="#fff"/>
+    <!-- Right wing -->
+    <polygon points="0,0 35,-50 20,0 45,-5" fill="#fff"/>
+  </g>
+  
+  <!-- Arms -->
+  <ellipse cx="110" cy="480" rx="38" ry="120" fill="#f5deb3" filter="url(#aotShadow)"/>
+  <ellipse cx="490" cy="480" rx="38" ry="120" fill="#f5deb3" filter="url(#aotShadow)"/>
+  
+  <!-- Hands (in fists) -->
+  <circle cx="80" cy="610" r="28" fill="#f5deb3" filter="url(#aotShadow)"/>
+  <circle cx="520" cy="610" r="28" fill="#f5deb3" filter="url(#aotShadow)"/>
+</svg>

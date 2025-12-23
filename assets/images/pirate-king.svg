@@ -1,0 +1,40 @@
+<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="600" height="600" fill="#1a1410"/>
+  <defs>
+    <linearGradient id="pirateGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffaa00;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="pirateRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff4444;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#cc0000;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Pirate skull -->
+  <circle cx="300" cy="200" r="80" fill="url(#pirateGold)"/>
+  <!-- Eye sockets -->
+  <circle cx="270" cy="180" r="18" fill="#000"/>
+  <circle cx="330" cy="180" r="18" fill="#000"/>
+  <!-- X over one eye (pirate theme) -->
+  <line x1="250" y1="160" x2="290" y2="200" stroke="url(#pirateRed)" stroke-width="4"/>
+  <line x1="290" y1="160" x2="250" y2="200" stroke="url(#pirateRed)" stroke-width="4"/>
+  <!-- Nose -->
+  <polygon points="300,220 290,240 310,240" fill="#000"/>
+  <!-- Grin -->
+  <path d="M 270 250 Q 300 270 330 250" stroke="url(#pirateRed)" stroke-width="4" fill="none"/>
+  <!-- Teeth -->
+  <rect x="275" y="248" width="8" height="8" fill="#fff"/>
+  <rect x="285" y="248" width="8" height="8" fill="#fff"/>
+  <rect x="295" y="248" width="8" height="8" fill="#fff"/>
+  <rect x="305" y="248" width="8" height="8" fill="#fff"/>
+  <rect x="315" y="248" width="8" height="8" fill="#fff"/>
+  <!-- Skull & Crossbones -->
+  <line x1="200" y1="320" x2="400" y2="320" stroke="url(#pirateGold)" stroke-width="8"/>
+  <circle cx="220" cy="320" r="12" fill="url(#pirateGold)"/>
+  <circle cx="380" cy="320" r="12" fill="url(#pirateGold)"/>
+  <!-- Crown/hat accent -->
+  <polygon points="220,100 300,60 380,100" fill="url(#pirateRed)"/>
+  <!-- "King" text indicator -->
+  <text x="300" y="450" font-size="40" fill="url(#pirateGold)" text-anchor="middle" font-weight="bold">⚓</text>
+</svg>

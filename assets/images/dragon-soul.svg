@@ -1,0 +1,46 @@
+<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="600" height="600" fill="#0a1428"/>
+  <defs>
+    <linearGradient id="dragonGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00dd00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00aa00;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="dragonGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffdd00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff9900;stop-opacity:1" />
+    </linearGradient>
+    <filter id="dragonGlow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Dragon head -->
+  <ellipse cx="250" cy="200" rx="80" ry="100" fill="url(#dragonGreen)" filter="url(#dragonGlow)"/>
+  <!-- Dragon horns -->
+  <polygon points="200,100 180,40 210,120" fill="url(#dragonGold)" filter="url(#dragonGlow)"/>
+  <polygon points="300,100 320,40 290,120" fill="url(#dragonGold)" filter="url(#dragonGlow)"/>
+  <!-- Dragon eyes -->
+  <circle cx="230" cy="180" r="15" fill="url(#dragonGold)" filter="url(#dragonGlow)"/>
+  <circle cx="270" cy="180" r="15" fill="url(#dragonGold)" filter="url(#dragonGlow)"/>
+  <circle cx="230" cy="180" r="8" fill="#000"/>
+  <circle cx="270" cy="180" r="8" fill="#000"/>
+  <!-- Dragon snout -->
+  <ellipse cx="250" cy="240" rx="30" ry="25" fill="url(#dragonGreen)" filter="url(#dragonGlow)"/>
+  <!-- Teeth -->
+  <rect x="235" y="255" width="6" height="12" fill="#fff"/>
+  <rect x="245" y="255" width="6" height="12" fill="#fff"/>
+  <rect x="255" y="255" width="6" height="12" fill="#fff"/>
+  <!-- Dragon body curve -->
+  <path d="M 330 250 Q 400 300 380 400 Q 350 450 300 420" stroke="url(#dragonGold)" stroke-width="20" fill="none" filter="url(#dragonGlow)"/>
+  <!-- Scales pattern -->
+  <circle cx="350" cy="300" r="12" fill="url(#dragonGold)" opacity="0.6" filter="url(#dragonGlow)"/>
+  <circle cx="370" cy="330" r="12" fill="url(#dragonGold)" opacity="0.6" filter="url(#dragonGlow)"/>
+  <!-- Tail spiral -->
+  <path d="M 300 420 Q 250 430 240 500" stroke="url(#dragonGold)" stroke-width="8" fill="none" filter="url(#dragonGlow)"/>
+  <!-- Soul orb -->
+  <circle cx="400" cy="350" r="35" fill="url(#dragonGold)" opacity="0.7" filter="url(#dragonGlow)"/>
+</svg>

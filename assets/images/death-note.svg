@@ -1,0 +1,59 @@
+<svg viewBox="0 0 600 750" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="dnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7700cc;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#440088;stop-opacity:0.15" />
+    </linearGradient>
+    <filter id="dnShadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  <rect width="600" height="750" fill="#1a0a1a"/>
+  <circle cx="300" cy="350" r="280" fill="url(#dnBg)" filter="url(#dnShadow)"/>
+  
+  <!-- Black hair -->
+  <path d="M 220 190 L 200 140 L 240 180 L 260 100 L 290 170 L 310 80 L 330 170 L 360 100 L 400 180 L 420 140 L 400 200 Q 350 170 300 170 Q 250 170 220 190" fill="#000" filter="url(#dnShadow)"/>
+  
+  <!-- Face (pale) -->
+  <ellipse cx="300" cy="270" rx="90" ry="105" fill="#e5d4c1" filter="url(#dnShadow)"/>
+  
+  <!-- Intense eyes (red/dark) -->
+  <ellipse cx="265" cy="235" rx="21" ry="30" fill="#fff" filter="url(#dnShadow)"/>
+  <ellipse cx="335" cy="235" rx="21" ry="30" fill="#fff" filter="url(#dnShadow)"/>
+  <circle cx="265" cy="240" r="15" fill="#cc0000"/>
+  <circle cx="335" cy="240" r="15" fill="#cc0000"/>
+  <circle cx="262" cy="232" r="6" fill="#fff" opacity="0.9"/>
+  <circle cx="332" cy="232" r="6" fill="#fff" opacity="0.9"/>
+  
+  <!-- Sinister eyebrows -->
+  <path d="M 245 225 Q 265 218 285 223" stroke="#000" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M 315 223 Q 335 218 355 225" stroke="#000" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Nose -->
+  <line x1="300" y1="260" x2="300" y2="285" stroke="#d4a574" stroke-width="1.5"/>
+  
+  <!-- Smirk -->
+  <path d="M 280 315 Q 300 328 320 315" stroke="#000" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Dark school uniform -->
+  <polygon points="170,360 430,360 410,660 190,660" fill="#1a1a2e" filter="url(#dnShadow)"/>
+  
+  <!-- White shirt under -->
+  <polygon points="200,390 400,390 390,520 210,520" fill="#f5f5f5" filter="url(#dnShadow)"/>
+  
+  <!-- Red tie accent -->
+  <polygon points="290,400 310,400 305,450 295,450" fill="#cc0000" filter="url(#dnShadow)"/>
+  
+  <!-- Arms -->
+  <ellipse cx="110" cy="480" rx="38" ry="120" fill="#e5d4c1" filter="url(#dnShadow)"/>
+  <ellipse cx="490" cy="480" rx="38" ry="120" fill="#e5d4c1" filter="url(#dnShadow)"/>
+  
+  <!-- Hands -->
+  <circle cx="80" cy="610" r="28" fill="#e5d4c1" filter="url(#dnShadow)"/>
+  <circle cx="520" cy="610" r="28" fill="#e5d4c1" filter="url(#dnShadow)"/>
+  
+  <!-- Death Note book in background (subtle) -->
+  <rect x="450" y="250" width="90" height="120" fill="#8b4513" opacity="0.3" filter="url(#dnShadow)"/>
+  <text x="495" y="320" font-size="40" fill="#cc0000" text-anchor="middle" opacity="0.4">死</text>
+</svg>

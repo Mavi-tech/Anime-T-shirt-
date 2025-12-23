@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spirit Blade — Otaku Tees</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="./index.html">Otaku<span>Tees</span></a>
+      <nav class="nav">
+        <a href="./catalog.html">Catalog</a>
+        <a href="./index.html#new">New</a>
+        <a href="./index.html#sale">Sale</a>
+      </nav>
+      <div class="actions">
+        <a class="btn ghost" href="./catalog.html">Back</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container product-page">
+    <div class="product-gallery">
+      <img class="hero-img" src="./assets/images/dragon.jpeg" alt="Anime Tee" />
+      <div class="thumbs">
+        <img src="./assets/images/bleach.jpeg" alt="Front view" />
+        <img src="./assets/images/1 peice.jpeg" alt="Back view" />
+        <img src="./assets/images/naruto.jpeg" alt="Print detail" />
+      </div>
+    </div>
+    <div class="product-info">
+      <h1>Spirit Blade</h1>
+      <p class="price xl">$29.00</p>
+      <p class="muted">Super‑soft 100% combed cotton tee with a bold graphic. True‑to‑size fit.</p>
+      <div class="options">
+        <div class="opt">
+          <label>Color</label>
+          <div class="swatches">
+            <button class="swatch black" aria-label="Black" disabled></button>
+            <button class="swatch white" aria-label="White" disabled></button>
+            <button class="swatch red" aria-label="Red" disabled></button>
+          </div>
+        </div>
+        <div class="opt">
+          <label>Size</label>
+          <div class="sizes">
+            <span class="size">S</span>
+            <span class="size">M</span>
+            <span class="size">L</span>
+            <span class="size">XL</span>
+            <span class="size">2XL</span>
+            <span class="size">3XL</span>
+          </div>
+        </div>
+      </div>
+      <div class="cta-col">
+        <a class="btn primary block" href="#">Add to Cart</a>
+        <p class="tiny muted">Note: Demo UI (no checkout). Replace with your backend later.</p>
+      </div>
+      <ul class="bullets">
+        <li>200gsm premium cotton</li>
+        <li>Pre‑shrunk, machine‑washable</li>
+        <li>Ethically sourced and printed</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container tiny">
+      <p class="muted">© <span id="year"></span> Otaku Tees</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

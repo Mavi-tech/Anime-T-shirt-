@@ -1,0 +1,55 @@
+<svg viewBox="0 0 600 750" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="bleachBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0088ff;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#0044cc;stop-opacity:0.25" />
+    </linearGradient>
+    <filter id="bleachShadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="600" height="750" fill="#0a0a14"/>
+  <circle cx="300" cy="350" r="280" fill="url(#bleachBg)" filter="url(#bleachShadow)"/>
+  
+  <!-- Orange spiky hair -->
+  <path d="M 220 180 L 200 120 L 240 170 L 260 80 L 290 160 L 310 70 L 330 160 L 360 80 L 380 170 L 420 120 L 400 180 Q 350 150 300 150 Q 250 150 220 180" fill="#ff6600" filter="url(#bleachShadow)"/>
+  
+  <!-- Face -->
+  <ellipse cx="300" cy="250" rx="85" ry="100" fill="#f5deb3" filter="url(#bleachShadow)"/>
+  
+  <!-- Eyes (determined look) -->
+  <ellipse cx="270" cy="215" rx="18" ry="26" fill="#fff" filter="url(#bleachShadow)"/>
+  <ellipse cx="330" cy="215" rx="18" ry="26" fill="#fff" filter="url(#bleachShadow)"/>
+  <circle cx="270" cy="220" r="12" fill="#0088ff"/>
+  <circle cx="330" cy="220" r="12" fill="#0088ff"/>
+  <circle cx="268" cy="212" r="5" fill="#fff" opacity="0.9"/>
+  <circle cx="328" cy="212" r="5" fill="#fff" opacity="0.9"/>
+  
+  <!-- Eyebrows -->
+  <path d="M 250 200 Q 270 195 290 198" stroke="#333" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M 310 198 Q 330 195 350 200" stroke="#333" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Nose -->
+  <line x1="300" y1="235" x2="300" y2="265" stroke="#d4a574" stroke-width="2"/>
+  
+  <!-- Mouth (serious) -->
+  <path d="M 280 295 L 320 295" stroke="#c9a87c" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Soul Reaper coat (white) -->
+  <polygon points="140,340 460,340 440,680 160,680" fill="#f5f5f5" filter="url(#bleachShadow)"/>
+  
+  <!-- Blue undergarment -->
+  <polygon points="170,380 430,380 420,550 180,550" fill="#0088ff" filter="url(#bleachShadow)"/>
+  
+  <!-- Arms -->
+  <ellipse cx="110" cy="450" rx="38" ry="120" fill="#f5deb3" filter="url(#bleachShadow)"/>
+  <ellipse cx="490" cy="450" rx="38" ry="120" fill="#f5deb3" filter="url(#bleachShadow)"/>
+  
+  <!-- Hands -->
+  <circle cx="85" cy="580" r="28" fill="#f5deb3" filter="url(#bleachShadow)"/>
+  <circle cx="515" cy="580" r="28" fill="#f5deb3" filter="url(#bleachShadow)"/>
+  
+  <!-- Zanpakuto sword silhouette on left -->
+  <line x1="80" y1="280" x2="130" y2="650" stroke="#999" stroke-width="8" opacity="0.4"/>
+</svg>

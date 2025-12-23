@@ -1,0 +1,40 @@
+<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="600" height="600" fill="#1a1a3a"/>
+  <defs>
+    <linearGradient id="stormBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0088ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0055cc;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="stormYellow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffff00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffcc00;stop-opacity:1" />
+    </linearGradient>
+    <filter id="stormGlow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Lightning bolts (background) -->
+  <path d="M 150 100 L 180 200 L 140 240 L 200 350" stroke="url(#stormYellow)" stroke-width="6" fill="none" filter="url(#stormGlow)"/>
+  <path d="M 450 80 L 420 180 L 460 240 L 400 360" stroke="url(#stormYellow)" stroke-width="6" fill="none" filter="url(#stormGlow)"/>
+  <!-- Storm cloud -->
+  <path d="M 150 150 Q 200 100 280 120 Q 350 110 420 150 Q 380 180 300 190 Q 200 185 150 150" fill="url(#stormBlue)" opacity="0.8"/>
+  <!-- Character center -->
+  <circle cx="300" cy="350" r="80" fill="url(#stormBlue)"/>
+  <!-- Energy aura -->
+  <circle cx="300" cy="350" r="100" fill="none" stroke="url(#stormYellow)" stroke-width="3" opacity="0.6" filter="url(#stormGlow)"/>
+  <!-- Character features -->
+  <circle cx="280" cy="330" r="12" fill="#fff"/>
+  <circle cx="320" cy="330" r="12" fill="#fff"/>
+  <circle cx="280" cy="330" r="6" fill="#000"/>
+  <circle cx="320" cy="330" r="6" fill="#000"/>
+  <!-- Energy waves -->
+  <path d="M 200 350 Q 250 320 300 350" stroke="url(#stormYellow)" stroke-width="3" fill="none" filter="url(#stormGlow)"/>
+  <path d="M 300 350 Q 350 320 400 350" stroke="url(#stormYellow)" stroke-width="3" fill="none" filter="url(#stormGlow)"/>
+  <!-- Base/arc symbol -->
+  <text x="300" y="480" font-size="60" fill="url(#stormYellow)" text-anchor="middle" filter="url(#stormGlow)">⚡</text>
+</svg>

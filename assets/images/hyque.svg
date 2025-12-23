@@ -1,0 +1,42 @@
+<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="600" height="600" fill="#1a0a0a"/>
+  <defs>
+    <linearGradient id="hyqueRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff4444;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#cc0000;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="hyqueWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#eeeeee;stop-opacity:1" />
+    </linearGradient>
+    <filter id="bloodGlow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Vampire face -->
+  <circle cx="300" cy="180" r="70" fill="url(#hyqueWhite)"/>
+  <!-- White/pale hair -->
+  <polygon points="270,110 250,50 280,100 300,30 320,100 350,50 330,110 340,150 310,120 300,125 290,120 260,150" fill="url(#hyqueWhite)"/>
+  <!-- Eyes (red/predatory) -->
+  <circle cx="270" cy="160" r="14" fill="#fff"/>
+  <circle cx="330" cy="160" r="14" fill="#fff"/>
+  <circle cx="270" cy="160" r="10" fill="url(#hyqueRed)"/>
+  <circle cx="330" cy="160" r="10" fill="url(#hyqueRed)"/>
+  <!-- Fangs -->
+  <polygon points="290,200 298,220 285,205" fill="#fff"/>
+  <polygon points="310,200 302,220 315,205" fill="#fff"/>
+  <!-- Bloodstains (red accents) -->
+  <path d="M 250 210 Q 240 220 245 235" stroke="url(#hyqueRed)" stroke-width="3" fill="none" filter="url(#bloodGlow)"/>
+  <path d="M 350 210 Q 360 220 355 235" stroke="url(#hyqueRed)" stroke-width="3" fill="none" filter="url(#bloodGlow)"/>
+  <!-- Outfit -->
+  <polygon points="210,270 390,270 380,480 220,480" fill="url(#hyqueRed)" opacity="0.85"/>
+  <!-- White undershirt -->
+  <polygon points="240,300 360,300 355,400 245,400" fill="url(#hyqueWhite)"/>
+  <!-- Aura/presence -->
+  <circle cx="300" cy="300" r="100" fill="none" stroke="url(#hyqueRed)" stroke-width="1" opacity="0.3" filter="url(#bloodGlow)"/>
+</svg>

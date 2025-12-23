@@ -1,0 +1,58 @@
+<svg viewBox="0 0 600 750" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="opBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff3333;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#cc0000;stop-opacity:0.2" />
+    </linearGradient>
+    <filter id="opShadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  <rect width="600" height="750" fill="#1a0000"/>
+  <circle cx="300" cy="350" r="280" fill="url(#opBg)" filter="url(#opShadow)"/>
+  
+  <!-- Straw Hat -->
+  <ellipse cx="300" cy="130" rx="100" ry="45" fill="#ffaa00" filter="url(#opShadow)"/>
+  <ellipse cx="300" cy="145" rx="80" ry="35" fill="#ff9900"/>
+  <polygon points="240,165 360,165 350,210 250,210" fill="#ffaa00" filter="url(#opShadow)"/>
+  <ellipse cx="300" cy="165" rx="50" ry="25" fill="#ff9900"/>
+  
+  <!-- Jolly Roger on hat -->
+  <circle cx="300" cy="150" r="30" fill="#fff" filter="url(#opShadow)"/>
+  <circle cx="300" cy="150" r="26" fill="#1a0000"/>
+  <circle cx="285" cy="138" r="5" fill="#fff"/>
+  <circle cx="315" cy="138" r="5" fill="#fff"/>
+  <polygon points="295,160 305,160 300,172" fill="#fff"/>
+  
+  <!-- Black spiky hair -->
+  <path d="M 220 210 L 200 170 L 240 205 L 260 150 L 290 200 L 310 140 L 330 200 L 360 150 L 400 205 L 420 170 L 400 220 Q 350 200 300 200 Q 250 200 220 210" fill="#000" filter="url(#opShadow)"/>
+  
+  <!-- Face -->
+  <ellipse cx="300" cy="270" rx="90" ry="105" fill="#f5deb3" filter="url(#opShadow)"/>
+  
+  <!-- Eyes (cheerful) -->
+  <ellipse cx="265" cy="235" rx="22" ry="30" fill="#fff" filter="url(#opShadow)"/>
+  <ellipse cx="335" cy="235" rx="22" ry="30" fill="#fff" filter="url(#opShadow)"/>
+  <circle cx="265" cy="240" r="15" fill="#000"/>
+  <circle cx="335" cy="240" r="15" fill="#000"/>
+  <circle cx="262" cy="230" r="7" fill="#fff" opacity="0.9"/>
+  <circle cx="332" cy="230" r="7" fill="#fff" opacity="0.9"/>
+  
+  <!-- Big smile -->
+  <path d="M 280 300 Q 300 330 320 300" stroke="#000" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Red vest -->
+  <polygon points="190,350 410,350 390,620 210,620" fill="#ff3333" filter="url(#opShadow)"/>
+  
+  <!-- Blue undershirt -->
+  <polygon points="220,380 380,380 370,520 230,520" fill="#0088ff" filter="url(#opShadow)"/>
+  
+  <!-- Arms -->
+  <ellipse cx="130" cy="480" rx="40" ry="125" fill="#f5deb3" filter="url(#opShadow)"/>
+  <ellipse cx="470" cy="480" rx="40" ry="125" fill="#f5deb3" filter="url(#opShadow)"/>
+  
+  <!-- Hands (fists) -->
+  <circle cx="100" cy="620" r="30" fill="#f5deb3" filter="url(#opShadow)"/>
+  <circle cx="500" cy="620" r="30" fill="#f5deb3" filter="url(#opShadow)"/>
+</svg>

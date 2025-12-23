@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catalog — Otaku Tees</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="./index.html">Otaku<span>Tees</span></a>
+      <nav class="nav">
+        <a href="./catalog.html" class="active">Catalog</a>
+        <a href="./index.html#new">New</a>
+        <a href="./index.html#sale">Sale</a>
+        <a href="./index.html#about">About</a>
+      </nav>
+      <div class="actions">
+        <a class="btn ghost" href="./index.html">Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="catalog-head">
+      <h1>All Anime Tees</h1>
+      <div class="filters-row">
+        <div class="chip">In stock</div>
+        <div class="chip">S‑3XL</div>
+        <div class="chip">Cotton</div>
+        <div class="chip">Graphic</div>
+      </div>
+    </div>
+
+    <div class="grid products-grid">
+      <!-- Repeat sample products -->
+      <a class="product-card" href="./product.html">
+        <div class="thumb">
+          <img src="./assets/images/dragon.jpeg" alt="Dragon Ball Tee" />
+          <span class="pill">New</span>
+        </div>
+        <div class="meta">
+          <h3>Dragon Ball Z</h3>
+          <p class="price">$29.00</p>
+        </div>
+      </a>
+      <a class="product-card" href="./product.html">
+        <div class="thumb">
+          <img src="./assets/images/bleach.jpeg" alt="Bleach Tee" />
+        </div>
+        <div class="meta">
+          <h3>Bleach</h3>
+          <p class="price">$32.00</p>
+        </div>
+      </a>
+      <a class="product-card" href="./product.html">
+        <div class="thumb">
+          <img src="./assets/images/1 peice.jpeg" alt="One Piece Tee" />
+        </div>
+        <div class="meta">
+          <h3>One Piece</h3>
+          <p class="price">$35.00</p>
+        </div>
+      </a>
+      <a class="product-card" href="./product.html">
+        <div class="thumb">
+          <img src="./assets/images/naruto.jpeg" alt="Naruto Tee" />
+        </div>
+        <div class="meta">
+          <h3>Naruto Shippuden</h3>
+          <p class="price">$31.00</p>
+        </div>
+      </a>
+      <a class="product-card" href="./product.html">
+        <div class="thumb">
+          <img src="./assets/images/AOT'.jpeg" alt="Attack on Titan Tee" />
+        </div>
+        <div class="meta">
+          <h3>Attack on Titan</h3>
+          <p class="price">$28.00</p>
+        </div>
+      </a>
+      <a class="product-card" href="./product.html">
+        <div class="thumb">
+          <img src="./assets/images/h x h.jpeg" alt="Hunter x Hunter Tee" />
+        </div>
+        <div class="meta">
+          <h3>Hunter x Hunter</h3>
+          <p class="price">$33.00</p>
+        </div>
+      </a>
+      <a class="product-card" href="./product.html">
+        <div class="thumb">
+          <img src="./assets/images/D N.jpeg" alt="Death Note Tee" />
+        </div>
+        <div class="meta">
+          <h3>Death Note</h3>
+          <p class="price">$30.00</p>
+        </div>
+      </a>
+      <a class="product-card" href="./product.html">
+        <div class="thumb">
+          <img src="./assets/images/My hero acdmy.jpeg" alt="My Hero Academia Tee" />
+        </div>
+        <div class="meta">
+          <h3>My Hero Academia</h3>
+          <p class="price">$34.00</p>
+        </div>
+      </a>
+      <a class="product-card" href="./product.html">
+        <div class="thumb">
+          <img src="./assets/images/dragon.jpeg" alt="Hyque Tee" />
+        </div>
+        <div class="meta">
+          <h3>Hyque</h3>
+          <p class="price">$36.00</p>
+        </div>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container tiny">
+      <p class="muted">© <span id="year"></span> Otaku Tees</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
